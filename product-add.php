@@ -40,7 +40,8 @@
 									<div class="appFormInputContainer">
 										<label for="description">Suppliers</label>
 										<select name="suppliers[]" id="suppliersSelect" multiple="">
-											<option value="">Select Supplier</option>
+											<option value="" disabled selected>Select Supplier</option>
+
 											<?php
 												$show_table = 'suppliers';
 												$suppliers = include('database/show.php');

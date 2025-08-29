@@ -9,78 +9,67 @@ body{
 }
 
 div.loginHeader{
-	text-align: center;
-}
-.alignLeft{
-	text-align: left;
-}
-div.loginHeader{
-	margin-bottom: 150px;
+    text-align: center;
 }
 div.loginHeader h1{
-	font-size: 100px;
-	color:#f685a2;
-	padding:0px;
-	margin:0px;
+    font-size: 150px;
+    color: rgb(2, 148, 26);
+    padding: 0px;
+    margin: 0px;
 }
 div.loginHeader p{
-	color:#ffdae3;
-	font-size: 50px;
-	margin:0px;
-	text-transform: uppercase;
-	display: inline-block;
+    font-size: 30px;
+    color: rgb(234, 241, 239);
+    padding: 0px;
+    margin: 0px;
+    width: 30%;
+    
+    margin: 0 auto;
 }
-
 div.loginHeader p:after{
-	content:'';
-	display: block;
-	height: 5px;
-	background: #f685a2;
-	margin:0 auto;
+    content: '';
+    display: block;
+    height: 5px;
+    width: 100%;
+    margin: 0 auto;
+    border-bottom: 8px  solid rgb(2, 148, 26);
 }
-
-div.loginBody form{
-	margin:0 auto;
-	width: 450px;
-	background: rgba(0,0,0,.5);
-	padding:50px;
-	border:2px solid #fff;
-	border-radius: 8px;
+div.loginBody form {
+    margin: 0 auto;
+    width: 500px;
+    background: rgba(60, 107, 58, 0.5);
+    padding: 50px;
+    border-radius: 10px; 
+    border: 2px solid rgb(148, 161, 173);
+    margin-top: 20px;
 }
-
-div.loginInputsContainer{
-	margin-top:30px;
-}
-
 div.loginInputsContainer label{
-	display: block;
-	text-transform: uppercase;
-	font-size: 20px;	
-	font-weight: bold;
-	color:#fff;
+    display: block;
+    text-transform: uppercase;
+    font-size: 20px;
+    font-weight: bold;
+    color:beige;
+    margin-top: 5px;
 }
-
 div.loginInputsContainer input{
-	height: 30px;
-	width:100%;
-	border:2px solid #d40339;
-	font-size:20px;
-	padding:5px;
-	text-align: center;
-	font-style: italic;
-}
-
+    height: 25px;
+    width: 100%;
+    border: 2px solid rgb(195, 208, 231);
+    font-size: 20px;
+    padding: 5px;
+    text-align: center;
+} 
 div.loginButtonContainer{
-	margin-top:40px;
-	text-align: center;
+    margin-top: 20px;
+    text-align: center;
 }
-
 div.loginButtonContainer button{
-	font-size: 20px;
-	padding: 10px 40px;
-	background: #f685a2;
-	border:none;
-	color: #fff;
+    margin-top: 20px;
+    font-size: 20px;
+    padding: 10px 30px;
+    background-color: rgb(40, 119, 33);
+    border: none;
+    color: antiquewhite;
 }
 
 
@@ -311,7 +300,7 @@ div.dasboard_content_container{
 	background: #f4f6f9;
 }
 h3.dashboard_logo{
-	color:#f685a1;
+	color:#60c44b;
 	font-size: 80px;
 	text-align: center;
 }
@@ -325,7 +314,7 @@ div.dashboard_sidebar_user img{
 	width:80px;
 	display: inline-block;
 	border-radius: 50%;
-	border:2px solid #f685a1;
+	border:2px solid #3fad35;
 	margin-right:5px;
 	vertical-align: middle;
 }
@@ -358,17 +347,17 @@ ul.dashboard_menu_lists li.liMainMenu a i{
 	width:30px;
 }
 ul.dashboard_menu_lists li.menuActive{
-	background: #f685a1;
+	background: #47d46b;
 	color: #fff;
 }
 
 ul.dashboard_menu_lists li:hover{
-	background: #f685a1;
+	background: #7cf182;
 	color: #fff;
 	transition: 0.3s all;
 }
 div.dashboard_topNav{
-	background: #fff;
+	background: #aaf7ae;
 	padding:20px;
 }
 div.dashboard_topNav a{
@@ -430,8 +419,8 @@ div#userAddFormContainer{
 	padding-top: 100px;
 }
 button.appBtn{
-    background: #f685a1;
-    border: 1px solid #f685a1;
+    background: #85f68b;
+    border: 1px solid #8ff685;
     color: #fff;
     padding: 10px;
     margin-top: 20px;
@@ -471,11 +460,11 @@ div.column-7{
 
 h1.section_header{
 	font-size: 21px;
-    color: #f685a1;
-    border-bottom: 1px solid #ffd7e1;
+    color: #85f698;
+    border-bottom: 1px solid #d7ffd7;
     padding-bottom: 11px;
     padding: 10px;
-    border-left: 4px solid #f690bf;
+    border-left: 4px solid #90f6af;
     margin-bottom: 15px;
 }
 table, th, td{    
@@ -501,7 +490,7 @@ p.userCount{
     font-size: 15px;
     font-weight: bold;
     text-transform: uppercase;
-    color: #f685a1;
+    color: #85f6a1;
 }
 
 a.subMenuLink{	
@@ -518,7 +507,7 @@ a.subMenuLink i{
 }
 
 ul.subMenus{
-	background: #c26a80;
+	background: #6ac26a;
 	display: none;
 }
 
@@ -532,7 +521,7 @@ i.mainMenuIconArrow{
 	font-weight: bold;
     border-top: 2px solid white;
     border-bottom: 2px solid white;
-    background: #763a49;
+    background: #41763a;
 }
 
 .productTextAreaInput{
@@ -553,8 +542,9 @@ i.mainMenuIconArrow{
 	border-color: #d2d2d2;
 }
 
+
 .orderProductBtn{
-    background: #d93f65;
+    background: #3fd94c;
     color: #fff;
 }
 .orderBtn{
@@ -622,12 +612,12 @@ div.orderProductRow{
 .appbtn{
     border: none;
     padding: 4px 8px;
-    background: #ff5858;
+    background: #58ff60;
     border-radius: 2px;
 }
 
 .removeOrderBtn{
-    background: #ff5858;
+    background:#58ff60;
     color: #fff;
     float: right;
 }
@@ -643,7 +633,7 @@ div.orderProductRow{
 .poList p{	
     font-weight: bold;
     text-transform: uppercase;
-    color: #d55f7d;
+    color: #5fd565;
     font-size: 16px;
 }
 
@@ -669,13 +659,13 @@ div.orderProductRow{
 }
 
 .updatePoBtn{
-	color: #f685a1;
-    background: #fff;
-    border: 1px solid #f685a1;
+	color: #85f69e;
+    background: #ffffff;
+    border: 1px solid #85f6ab;
 }
 .updatePoBtn:hover{
 	color: #fff;
-    background:  #f685a1;
+    background:  #9cf685;
 }
 
 .po-badge{	
@@ -684,7 +674,7 @@ div.orderProductRow{
 }
 
 .po-badge-pending{
-    background: #ff7c76;
+    background: #7bff76;
     border-color: #556455;
 }
 
@@ -778,7 +768,7 @@ div.dashboard_content_main{
     width: 100%;
 }
 .reportType:hover{
-	background: #763a49;
+	background: #4b763a;
     color: #fff;
 }
 .reportExportBtn{
@@ -786,16 +776,16 @@ div.dashboard_content_main{
     display: inline-block;
     text-decoration: none;
     text-transform: uppercase;
-    background: #f685a1;
+    background: #85f6ab;
     color: white;
     margin-left: 13px;
     font-size: 11px;
 	border: 1px solid transparent;
 }
 .reportExportBtn:hover{
-	border: 1px solid #f685a1;
+	border: 1px solid #85f6a1;
 	background: #fff;
-	color: #f685a1;
+	color: #85f68b;
 }
 .reportType p{
 	font-size: 20px;
@@ -870,8 +860,28 @@ td.bgGreen{
     border-bottom: 1px solid #f0f0f0;
 }
 .permissionActive{
-    background: #f685a1;
+    background: #85f694;
     color: #fff;
     border: 1px solid #de2855;
     transition: 0.3s ;
+}    
+
+
+
+.liMainMenu > a.showHideSubMenu,
+.liMainMenu > a.showHideSubMenu:focus,
+.liMainMenu > a.showHideSubMenu:active {
+    background-color: green; 
+    color: white;
 }
+
+.liMainMenu > a.showHideSubMenu:hover {
+    background-color: darkgreen;
+}
+
+.subMenuLink:focus,
+.subMenuLink:active {
+    outline: none;
+    background-color: transparent;
+}
+

@@ -37,7 +37,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-	<title>IMS Login - Inventory Management System</title>
+	<title>IMBUS Login - Inventory Management System</title>
 
 	<link rel="stylesheet" type="text/css" href="css/login.css">
 </head>

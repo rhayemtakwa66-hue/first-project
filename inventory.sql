@@ -340,6 +340,12 @@ ALTER TABLE `requests`
 --
 ALTER TABLE `suppliers`
   ADD CONSTRAINT `fk_created_by` FOREIGN KEY (`created_by`) REFERENCES `users` (`id`);
+ALTER TABLE order_product DROP FOREIGN KEY order_product_ibfk_2;
+ALTER TABLE productsuppliers DROP FOREIGN KEY productsuppliers_ibfk_1;
+ALTER TABLE requests DROP FOREIGN KEY requests_ibfk_1;
+ALTER TABLE order_product DROP FOREIGN KEY order_product_ibfk_1;
+ALTER TABLE productsuppliers DROP FOREIGN KEY productsuppliers_ibfk_2;
+
 COMMIT;
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;

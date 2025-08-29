@@ -15,6 +15,7 @@
 
 	// Get line graph data - delivery history per day
 	include('database/delivery_history.php');
+
 ?>
 <!DOCTYPE html>
 <html>
